@@ -1,0 +1,18 @@
+YOLO11 Model Download Link
+============================
+
+Download the fine-tuned YOLO11 model (best.pt) from the following Google Drive link:
+
+https://drive.google.com/file/d/1keWYv4bwzMgcPSirAxfs1wKjgVnX1fbv/view?usp=share_link
+
+Instructions:
+1. Click the link above
+2. Download the file "best.pt"
+3. Place the downloaded "best.pt" file in the project root directory
+4. The file structure should be:
+   Football-Analysis-System-Using-YOLO11/
+   ├── best.pt  <- Place the downloaded model here
+   ├── main.py
+   └── ...
+
+Note: The model file is required for the system to work properly. 
