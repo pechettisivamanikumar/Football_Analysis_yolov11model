@@ -3,7 +3,7 @@
 
 **Project:** Cross-Camera and Single Feed Soccer Player Re-Identification  
 **Technology Stack:** YOLOv11, ByteTrack, OpenCV, Supervision Library  
-**Date:** December 2024
+**Date:** July 2024
 
 ---
 
